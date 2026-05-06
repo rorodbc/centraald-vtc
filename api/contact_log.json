@@ -1,0 +1,22 @@
+[
+    {
+        "date": "2026-05-05 00:30:13",
+        "name": "DJIDJOHO MARIE-ROSARIO SAGBO",
+        "email": "rosariosagbo03@gmail.com",
+        "phone": "0699314215",
+        "subject": "TEST",
+        "message_contact": "Veuillez entrer un message",
+        "ip": "::1",
+        "status": "sent"
+    },
+    {
+        "date": "2026-05-05 00:16:19",
+        "name": "DJIDJOHO MARIE-ROSARIO SAGBO",
+        "email": "rosariosagbo03@gmail.com",
+        "phone": "0699314215",
+        "subject": "TEST",
+        "message_contact": "je veux installer un os serveur sur un laptop que je vais connecter a mon router wifi via rj45 pour en faire un serveur local accessible \u00e0 distance que me proposes-tu ?",
+        "ip": "::1",
+        "status": "sent"
+    }
+]

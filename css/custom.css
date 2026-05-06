@@ -1,0 +1,61 @@
+/* Style du formulaire VTC */
+.bg-secondary {
+    background: rgba(0, 0, 0, 0.85) !important;
+    backdrop-filter: blur(10px);
+}
+
+.form-control,
+.form-select {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.3);
+}
+
+.btn-light {
+    background: #ffc107;
+    color: #000;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-light:hover {
+    background: #ffca2c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Animation fadeIn */
+.fadeInLeft {
+    animation: fadeInLeft 0.8s ease-out;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .carousel-caption {
+        position: relative;
+        left: 0;
+        top: 0;
+        padding: 20px;
+    }
+
+    .bg-secondary {
+        margin-top: 20px;
+    }
+}

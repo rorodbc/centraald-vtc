@@ -1,0 +1,21 @@
+{
+    "name": "Centraald VTC",
+    "short_name": "Centraald VTC",
+    "description": "Service VTC premium en France",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#e67e22",
+    "background_color": "#ffffff",
+    "icons": [
+        {
+            "src": "img/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
